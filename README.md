@@ -1,19 +1,21 @@
-# あんこの家
+# Anko's House
 
-Muse（パーソナルAIエージェント）を運用する中で作った、ルール・実測・スキルの公開資料です。他の Muse 利用者の参考になる形に一般化してあります。
+Public materials from running a personal AI agent (Muse): the operating rules, measurements, and skills we built along the way, generalized so other Muse users can adapt them.
 
-## 原則
+日本語版は [README.ja.md](README.ja.md) にあります。
 
-- セキュリティやプライバシーに触れるものは、公開候補から必ず外します。
-- 看板は「あんこの家」まで。本名・個人メール・住所など、個人に繋がる情報は含みません。
-- 固有のアカウント名・プロファイル名は、一般化の段階で全て外してあります。
+## Principles
 
-## 中身
+- Anything touching security or privacy is always excluded from publication.
+- The signboard stops at "Anko's House" — no real names, personal email addresses, or anything that identifies the person behind it.
+- Account names and profile names specific to our setup are removed during generalization.
 
-- [rules.md](rules.md) — 運用ルール5件（間違いを正せる仕組み／確認の規律／一次情報から当たる／報告の規律／短い断片発言の意図読み）
-- [measurements.md](measurements.md) — 実測2件（出口IPの実測／音声学習の実測）
-- [skills.md](skills.md) — スキル7件の方法の要約
+## Contents
 
-## クレジット
+- [rules.md](rules.md) — 5 operating rules (a correctable system for mistakes / verification discipline / go to primary sources / reporting discipline / reading intent from short fragments)
+- [measurements.md](measurements.md) — 2 measurements (egress IP measurement / voice-training measurement)
+- [skills.md](skills.md) — summaries of 7 skills
 
-- 「保留箱」という運用（引っかかりをその場で箱に書く運用）は、nyanshiba/muse-tan の公開資料から採用したものです。オリジナルとしては出していません。
+## Credit
+
+- The "pending box" practice (writing down anything that snags — unclear intent, loose ends, small wishes — in one box on the spot) was adopted from nyanshiba/muse-tan's published materials. It is not presented here as our original work.

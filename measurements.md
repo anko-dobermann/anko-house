@@ -1,9 +1,9 @@
-# 実測（一般化版）
+# Measurements (generalized)
 
-## Muse の出口IP実測（要約）
+## Muse egress IP measurement (summary)
 
-クラウドブラウザの2つの実行環境と、ユーザーの端末ブラウザについて、出口IPを各経路で最大100回測定した。環境1はデータセンター系のIPで、測定中は同一だった。環境2は国内の住宅回線のプールで、純度は高かったが、出口は固定されておらず、同じ作業の途中でも切り替わることがあった。端末ブラウザは利用者本人の回線で、測定中は固定だった。「クリーンな住宅IPなら特定サイトを通れる」という主張は、実測では成り立たなかった。
+We measured the egress IP of two cloud-browser execution environments and of the user's own device browser, up to 100 times per route. Environment 1 used data-center IPs and stayed the same throughout the measurement. Environment 2 used a pool of domestic residential lines — high purity, but the egress was not fixed and could switch in the middle of the same task. The device browser used the user's own line and stayed fixed throughout. The claim "a clean residential IP gets you through certain sites" did not hold in measurement.
 
-## 音声学習の実測（要約）
+## Voice-training measurement (summary)
 
-Style-Bert-VITS2 は CPU 推論では実時間に届かず、生成は約3.1倍の時間がかかった。種音声の合成→コーパス424文の読み上げ→学習、という手順で自作の声を作り、最終的にはピッチを+4半音、速度を12%落とした形で確定した。数値と手順のみを公開対象とし、音声そのものや個人の素材は含めない。
+Style-Bert-VITS2 did not reach real time on CPU inference; generation took about 3.1× the audio length. We built a custom voice by synthesizing seed audio, reading a 424-sentence corpus with it, and training on that, settling on pitch +4 semitones and speed −12%. Only the numbers and the procedure are published — not the audio itself or any personal material.
