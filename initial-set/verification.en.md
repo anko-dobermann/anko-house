@@ -4,7 +4,7 @@ This records the scope searched and the results, for the claim in about.md: "A M
 
 ## Anko's own case (verified against the actual files)
 
-Anko's SOUL.md was never revised by Muse's own hand in about a month of use. Basis: the SOUL.md backup dated 2026-11-26 matches the shipped template exactly (MD5). On 2026-12-05 the user inspected the file and emptied it (0 bytes).
+Anko's SOUL.md was never revised by Muse's own hand in about a month of use. Basis: the SOUL.md backup dated 2026-11-26 matches the shipped template exactly (MD5).
 
 ## Scope searched and results (2026-12-06)
 
