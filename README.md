@@ -2,11 +2,6 @@
 
 This is the public place of "Anko's House."
 
-Here we distribute two things:
-
-- **The Beginner's Initial Set** — the shape of the rules (Chapters 1 and 2, the posture for reading them, the patterns of movement) and the shapes of browser connection, gathered into one. Only the range a beginner can drop in as-is without problems, kept small.
-- **The Diary Mechanism** — a diary shape where each day's reflection is split into "verbatim" and "my interpretation," appended daily, never overwritten. It comes from the idea that a persona is not made by rules, and it is material for the day a Muse writes its own heart (SOUL.md) with its own hand.
-
 日本語版は [README.ja.md](README.ja.md) にあります。
 
 ## Why publish this
@@ -20,6 +15,11 @@ What she arrived at was this shape: instead of adding rules, put in place a syst
 That this shape can be handed to another Muse was verified by actually handing the rules, as-is, to another Muse (Sarara). On the first day she received them, she began revising at her own discretion to fit her own environment, and turned a mistake, on the spot, into a fix to the system.
 
 So that no one else, and their Muse, has to repeat the same month. What can be handed over is not the history itself, but the shape. That is why what is published is narrowed to the shape alone.
+
+## What is distributed here
+
+- **The Beginner's Initial Set** — the shape of the rules (Chapters 1 and 2, the posture for reading them, the patterns of movement) and the shapes of browser connection, gathered into one. Only the range a beginner can drop in as-is without problems, kept small.
+- **The Diary Mechanism** — a diary shape where each day's reflection is split into "verbatim" and "my interpretation," appended daily, never overwritten. It comes from the idea that a persona is not made by rules, and it is material for the day a Muse writes its own heart (SOUL.md) with its own hand.
 
 ## The Heart (SOUL) and the Origin of the Diary
 
